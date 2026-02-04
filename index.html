@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Geolocalización Global | Tecnología Espacial</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    
+    <!-- Google Fonts 
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">-->
+    <link rel="stylesheet" href="styles/css.css">
+</head>
+<body>
+     <nav>
+            <ul>
+                <li><a href="#geo">GEOLOCALIZACIÓN</a></li>
+                <li><a href="#tipos">TECNOLOGÍAS</a></li>
+                <li><a href="#apps">APLICACIONES</a></li>
+                <li><a href="#api">API</a></li>
+                <li><a href="#clave">INTEGRACIÓN</a></li>
+                <li><a href="#ubicacion">UBICACIÓN</a></li>
+                <li><a href="#mapa">MAPA EN VIVO</a></li>
+            </ul>
+        </nav>
+    <!-- Starfield -->
+    <div class="stars" id="stars"></div>
+    
+    <!-- Grid Background -->
+    <div class="grid-background"></div>
+            <div class="title-section">
+                <h1>GEOLOCALIZACIÓN GLOBAL</h1>
+                <p class="subtitle">Sistema de Posicionamiento Espacial Avanzado</p>
+            <div class="earth-wrap">
+                <div class="earth"></div>
+            </div>
+
+        </header>
+        <!-- Sections -->
+        <section id="geo">
+            <h2>¿QUÉ ES GEOLOCALIZACIÓN?</h2>
+            <p>
+                La geolocalización es una tecnología espacial avanzada que permite determinar la ubicación 
+                geográfica precisa de cualquier dispositivo, persona o activo en tiempo real mediante sistemas 
+                satelitales GPS, redes de comunicación inalámbrica, torres de telefonía celular y análisis 
+                de direcciones IP.
+            </p>
+            <p>
+                Esta tecnología revolucionaria ha transformado la manera en que interactuamos con nuestro 
+                entorno digital y físico, permitiendo aplicaciones que van desde navegación autónoma hasta 
+                servicios de emergencia críticos, logística de precisión y experiencias de realidad aumentada.
+            </p>
+        </section>
+
+        <section id="tipos">
+            <h2>TECNOLOGÍAS DE GEOLOCALIZACIÓN</h2>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-icon glow">🛰️</div>
+                    <h3>GPS SATELITAL</h3>
+                    <p>Red global de satélites en órbita que proporciona posicionamiento tridimensional con precisión de 5-10 metros en tiempo real</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon glow">🌐</div>
+                    <h3>GEOLOCALIZACIÓN IP</h3>
+                    <p>Sistema de localización mediante análisis de direcciones IP y bases de datos geográficas distribuidas globalmente</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon glow">📡</div>
+                    <h3>REDES WI-FI</h3>
+                    <p>Triangulación de alta precisión mediante puntos de acceso inalámbrico para localización en entornos interiores</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon glow">📱</div>
+                    <h3>REDES MÓVILES</h3>
+                    <p>Posicionamiento mediante torres celulares 5G y algoritmos avanzados de triangulación de señales</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon glow">🔵</div>
+                    <h3>BLUETOOTH BEACONS</h3>
+                    <p>Localización de ultra precisión en espacios cerrados mediante tecnología Bluetooth Low Energy</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon glow">🗺️</div>
+                    <h3>SISTEMAS HÍBRIDOS</h3>
+                    <p>Fusión inteligente de múltiples tecnologías para máxima precisión y cobertura global continua</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="apps">
+            <h2>APLICACIONES LÍDERES</h2>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h3>GOOGLE MAPS</h3>
+                    <p>Navegación en tiempo real con información de tráfico, búsqueda de lugares y planificación inteligente de rutas optimizadas</p>
+                </div>
+                <div class="tech-card">
+                    <h3>UBER</h3>
+                    <p>Plataforma de movilidad que conecta conductores y pasajeros mediante geolocalización de precisión submétrica</p>
+                </div>
+                <div class="tech-card">
+                    <h3>WAZE</h3>
+                    <p>Sistema colaborativo de navegación con actualizaciones en tiempo real sobre tráfico, incidentes y rutas alternativas</p>
+                </div>
+                <div class="tech-card">
+                    <h3>INSTAGRAM</h3>
+                    <p>Red social con etiquetado geográfico y descubrimiento de contenido basado en ubicación y proximidad</p>
+                </div>
+                <div class="tech-card">
+                    <h3>POKÉMON GO</h3>
+                    <p>Realidad aumentada geolocalizada que fusiona el mundo digital con ubicaciones físicas reales</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="api">
+            <h2>INTERFAZ DE PROGRAMACIÓN API</h2>
+            <p>
+                Una API (Application Programming Interface) es un conjunto estructurado de protocolos, 
+                herramientas y definiciones que permite la comunicación segura y estandarizada entre 
+                diferentes sistemas de software y plataformas tecnológicas.
+            </p>
+            <p>
+                Las APIs de geolocalización proporcionan acceso a infraestructura de posicionamiento 
+                satelital sin necesidad de desarrollar sistemas propietarios, permitiendo integración 
+                con servicios como Google Maps API, Mapbox, OpenStreetMap y plataformas especializadas 
+                de geolocalización empresarial.
+            </p>
+        </section>
+
+        <section id="clave">
+            <h2>GENERACIÓN DE CLAVES API</h2>
+            <ol class="steps-list">
+                <li>
+                    <strong>REGISTRO EN PLATAFORMA:</strong> Crear cuenta verificada en el servicio 
+                    del proveedor de API (Google Cloud Platform, Mapbox, HERE Technologies)
+                </li>
+                <li>
+                    <strong>CREACIÓN DE PROYECTO:</strong> Inicializar proyecto nuevo en el panel 
+                    de control con configuración de parámetros y restricciones de seguridad
+                </li>
+                <li>
+                    <strong>ACTIVACIÓN DE SERVICIOS:</strong> Habilitar APIs específicas requeridas 
+                    (Maps, Geocoding, Directions, Places, Distance Matrix)
+                </li>
+                <li>
+                    <strong>GENERACIÓN DE CREDENCIALES:</strong> Crear clave API con restricciones 
+                    de dominios autorizados, IPs permitidas y límites de cuota
+                </li>
+                <li>
+                    <strong>IMPLEMENTACIÓN SEGURA:</strong> Integrar la clave siguiendo protocolos 
+                    de seguridad y nunca exponerla en repositorios públicos
+                </li>
+            </ol>
+        </section>
+
+        <section id="ubicacion">
+            <h2>TIPOS DE UBICACIÓN</h2>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h3>UBICACIÓN ABSOLUTA</h3>
+                    <p>Coordenadas geográficas precisas en latitud y longitud que definen un punto único en el sistema de referencia terrestre</p>
+                </div>
+                <div class="tech-card">
+                    <h3>UBICACIÓN RELATIVA</h3>
+                    <p>Posición definida en relación con otros puntos de referencia conocidos y landmarks geográficos</p>
+                </div>
+                <div class="tech-card">
+                    <h3>UBICACIÓN GEOGRÁFICA</h3>
+                    <p>Descripción basada en características naturales, divisiones políticas o elementos culturales del territorio</p>
+                </div>
+                <div class="tech-card">
+                    <h3>UBICACIÓN FÍSICA</h3>
+                    <p>Espacio tridimensional tangible que ocupa un objeto o entidad en el mundo real</p>
+                </div>
+                <div class="tech-card">
+                    <h3>UBICACIÓN EN TIEMPO REAL</h3>
+                    <p>Posición actualizada continuamente mediante sistemas de rastreo satelital y sensores dinámicos</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="mapa">
+            <h2>UBICACIÓN EN TIEMPO REAL</h2>
+            <p id="status">
+                <span class="loading"></span> Inicializando sistema de geolocalización...
+            </p>
+            <div id="map"></div>
+        </section>
+
+           <footer class="footer">
+
+      <div class="footer-inner">
+
+        <div class="footer-col">
+          <h4> GEOLOCALIZACIÓN</h4>
+          <p> 
+         SABER HACER 1 - GEOLOCALIZACIÓN <br>
+            <strong>Desarrollo Web</strong>.
+          </p>
+        </div>
+
+       
+
+        <div class="footer-col">
+          <h4>Datos académicos</h4>
+          <ul>
+            <li>Universidad Tecnológica</li>
+            <li>Carrera: Desarrollo de Software</li>
+            <li>Materia: Desarrollo Web</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-line"></div>
+
+      <div class="footer-bottom">
+        <span>© 2026 —  GEOLOCALIZACIÓN </span>
+        <span>Desarrollado por Victoria Carolina y Naylea Aguilar</span>
+      </div>
+
+    </footer>
+
+
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <script>
+        // Generate starfield
+        const starsContainer = document.getElementById('stars');
+        for (let i = 0; i < 200; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            star.style.width = Math.random() * 3 + 'px';
+            star.style.height = star.style.width;
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.animationDelay = Math.random() * 3 + 's';
+            starsContainer.appendChild(star);
+        }
+
+        // Geolocation
+        const status = document.getElementById("status");
+
+        if (navigator.geolocation) {
+            status.innerHTML = '<span class="loading"></span> Obteniendo coordenadas satelitales...';
+
+            navigator.geolocation.getCurrentPosition(
+                function (position) {
+                    const lat = position.coords.latitude;
+                    const lng = position.coords.longitude;
+                    const accuracy = position.coords.accuracy;
+
+                    status.innerHTML = `
+                        📍 <strong>COORDENADAS:</strong> ${lat.toFixed(6)}°N, ${lng.toFixed(6)}°E 
+                        | <strong>PRECISIÓN:</strong> ±${accuracy.toFixed(0)}m
+                    `;
+
+                    // Initialize map with dark theme
+                    const map = L.map('map').setView([lat, lng], 15);
+
+                    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+                        attribution: '© OpenStreetMap | © CARTO',
+                        maxZoom: 19
+                    }).addTo(map);
+
+                    // Custom neon marker
+                    const customIcon = L.divIcon({
+                        className: 'custom-marker',
+                        html: `<div style="
+                            background: radial-gradient(circle, #00ffff, #0080ff);
+                            width: 30px;
+                            height: 30px;
+                            border-radius: 50%;
+                            border: 3px solid #00ffff;
+                            box-shadow: 
+                                0 0 20px rgba(0, 255, 255, 0.8),
+                                0 0 40px rgba(0, 255, 255, 0.4),
+                                inset 0 0 10px rgba(255, 255, 255, 0.5);
+                            animation: pulse-marker 2s ease-in-out infinite;
+                        "></div>
+                        <style>
+                            @keyframes pulse-marker {
+                                0%, 100% { transform: scale(1); }
+                                50% { transform: scale(1.2); }
+                            }
+                        </style>`,
+                        iconSize: [30, 30],
+                        iconAnchor: [15, 15]
+                    });
+
+                    L.marker([lat, lng], { icon: customIcon }).addTo(map)
+                        .bindPopup(`
+                            <div style="
+                                text-align: center;
+                                padding: 15px;
+                                background: linear-gradient(135deg, #001a33, #003366);
+                                border: 2px solid #00ffff;
+                                border-radius: 10px;
+                                font-family: 'Orbitron', sans-serif;
+                            ">
+                                <strong style="color: #00ffff; font-size: 1.2rem;">📍 TU UBICACIÓN</strong><br>
+                                <span style="color: #66d9ff; font-size: 0.95rem;">
+                                    ${lat.toFixed(6)}°, ${lng.toFixed(6)}°
+                                </span>
+                            </div>
+                        `)
+                        .openPopup();
+
+                    // Neon accuracy circle
+                    L.circle([lat, lng], {
+                        color: '#00ffff',
+                        fillColor: '#00bfff',
+                        fillOpacity: 0.15,
+                        radius: accuracy,
+                        weight: 2
+                    }).addTo(map);
+
+                },
+                function (error) {
+                    let errorMsg = '';
+                    switch(error.code) {
+                        case error.PERMISSION_DENIED:
+                            errorMsg = "❌ PERMISO DENEGADO | Habilita el acceso en configuración";
+                            break;
+                        case error.POSITION_UNAVAILABLE:
+                            errorMsg = "⚠️ SEÑAL NO DISPONIBLE | Verifica conexión satelital";
+                            break;
+                        case error.TIMEOUT:
+                            errorMsg = "⏱️ TIEMPO AGOTADO | Reintentar conexión";
+                            break;
+                        default:
+                            errorMsg = "❌ ERROR DE SISTEMA | Contacta soporte técnico";
+                    }
+                    status.innerHTML = errorMsg;
+                },
+                {
+                    enableHighAccuracy: true,
+                    timeout: 10000,
+                    maximumAge: 0
+                }
+            );
+        } else {
+            status.innerHTML = "❌ NAVEGADOR INCOMPATIBLE | Actualiza a versión moderna";
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+    </script>
+
+</body>
+</html>
